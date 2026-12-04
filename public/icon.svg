@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D0BCFF"/>
+      <stop offset="50%" stop-color="#9A82DB"/>
+      <stop offset="100%" stop-color="#6750A4"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFB8C8"/>
+      <stop offset="100%" stop-color="#7D5260"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="16" stdDeviation="24" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="128" fill="#141218"/>
+  <rect x="32" y="32" width="448" height="448" rx="96" fill="#211F26" stroke="#49454F" stroke-width="2"/>
+  <g filter="url(#shadow)">
+    <path d="M216 112 H296 C309.255 112 320 122.745 320 136 C320 158.091 337.909 176 360 176 C373.255 176 384 186.745 384 200 V256 C384 269.255 373.255 280 360 280 C337.909 280 320 297.909 320 320 C320 333.255 309.255 344 296 344 H256 C242.745 344 232 333.255 232 320 C232 297.909 214.091 280 192 280 C178.745 280 168 269.255 168 256 V160 C168 133.49 189.49 112 216 112 Z" fill="url(#primaryGrad)"/>
+    <path d="M190 280 C170 300 150 330 144 368 C160 368 180 364 200 354 C208 380 230 400 264 400 C298 400 320 376 324 350 H368 C385.673 350 400 335.673 400 318 V260 C380 250 360 236 352 208" fill="none" stroke="url(#accentGrad)" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <path d="M220 200 L180 236 L220 272" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M292 200 L332 236 L292 272" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M272 192 L240 280" fill="none" stroke="#EADDFF" stroke-width="18" stroke-linecap="round"/>
+</svg>
